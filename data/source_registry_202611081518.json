@@ -4,20 +4,18 @@
   "sources": [
     {
       "id": "LOCAL_CURRENT",
-      "title": "Escuela Alemana San Salvador, Sobre nosotros",
-      "url": "https://ds.edu.sv/index.php?page=sobre-nosotros",
+      "title": "School about page",
       "access": "Full public page opened. Current routed site; page contains board 2025–2026.",
-      "evidence": "“Una en 4° grado A1.” School verifies a grade-4 A1 checkpoint, not an exhaustive receptive vocabulary list, nor that this child has that proficiency.",
+      "evidence": "“Una en 4° grado A1.” School verifies a grade-4 A1 checkpoint, not an exhaustive receptive vocabulary list, nor a claim about any individual student's proficiency.",
       "evidenceStatus": "primary_source_opened",
       "checkedAt": "2026-11-08",
       "checkedTimezone": "America/El_Salvador"
     },
     {
       "id": "LOCAL_PRIMARY_INDEX",
-      "title": "Escuela Alemana, Primaria (legacy indexed page)",
-      "url": "https://ds.edu.sv/primaria/",
+      "title": "Primary school page (legacy indexed)",
       "access": "Search-index excerpt only. WebFetch 404; public requests fallback 406. Do not present as retrieved current curriculum.",
-      "evidence": "Primaria 1–4; German-medium Deutsch, Mathematik, Sachkunde, Kunst, Motorik, Freiarbeit, Deutsch.Labor. Indexed German version: https://ds.edu.sv/de/primaria/.",
+      "evidence": "Primaria 1–4; German-medium Deutsch, Mathematik, Sachkunde, Kunst, Motorik, Freiarbeit, Deutsch.Labor. Indexed German version of the same institutional primary page.",
       "evidenceStatus": "historical_search_index_only",
       "checkedAt": "2026-11-08",
       "checkedTimezone": "America/El_Salvador"
@@ -25,7 +23,6 @@
     {
       "id": "LOCAL_G1_INDEX",
       "title": "Temario 2023/24 grado 1 (historical indexed document)",
-      "url": "https://ds.edu.sv/?download_id=2604&sdm_process_download=1",
       "access": "Search-index excerpt, not recovered PDF; public fallback returned 406. Historical, not 2026 binding requirements.",
       "evidence": "Schule; Familie/Zuhause; Lebensmittel; Feste; Mein Körper; Kleidung. Maths: left/right, comparing, shapes, money/time. Sachunterricht: plants/animals, body, air, light/shadow, construction, time.",
       "evidenceStatus": "historical_search_index_only",
@@ -35,7 +32,6 @@
     {
       "id": "LOCAL_G2_INDEX",
       "title": "Temario grado 2 (historical indexed document)",
-      "url": "https://ds.edu.sv/?download_id=2625&sdm_process_download=1",
       "access": "Search-index excerpt only; public fallback 406. Small excerpt; do not extrapolate full syllabus.",
       "evidence": "Familie und Freunde; numbers to 100; Geobrett; Die Zeit vergeht; Das Wetter.",
       "evidenceStatus": "historical_search_index_only",
@@ -45,7 +41,6 @@
     {
       "id": "LOCAL_G3_INDEX",
       "title": "Temario 2023/24 grado 3 (historical indexed document)",
-      "url": "https://ds.edu.sv/?download_id=2626&smd_process_download=1",
       "access": "Search-index excerpt. WebFetch now returns new-site homepage, not curriculum; fallback 406. Note original URL spelling smd, do not silently alter.",
       "evidence": "Deutsch: Schule, Körper/Gesundheit, Lektüre, Mein Jahr, Feste, Haus, Tiere. Maths: to 1000, operations, symmetry, word problems, shapes/solids, lengths/time. Sachkunde: classroom rules, forest animals, nutrition, speed, water/sea, maps, water cycle, media.",
       "evidenceStatus": "historical_search_index_only",
@@ -125,9 +120,9 @@
     {
       "id": "SKU_LOCAL",
       "title": "Previously verified 15-page Germany unit",
-      "url": "/workspace/micho/Sachkunde_Revision_202611081035/Cobertura_Sachkunde_202611081117.md",
+      "url": "internal coverage notes (path omitted)",
       "access": "Full internal coverage report read; upstream report says all 15 source pages visually verified. No claim to re-review scans this turn.",
-      "evidence": "Actual Jorgito unit: landscape, neighbors, countries vs states/capitals/cities, seas/lakes/rivers, spatial relations, timeline/history, monuments, comparison, instructions. P7 explicitly glosses vorher, Staat, wiedervereint, bestehen aus, dort, getrennt, hoch/höher/am höchsten. Do not transfer outdated population/political office holders into vocabulary questions.",
+      "evidence": "Current unit: landscape, neighbors, countries vs states/capitals/cities, seas/lakes/rivers, spatial relations, timeline/history, monuments, comparison, instructions. P7 explicitly glosses vorher, Staat, wiedervereint, bestehen aus, dort, getrennt, hoch/höher/am höchsten. Do not transfer outdated population/political office holders into vocabulary questions.",
       "evidenceStatus": "internal_verified_source_report",
       "checkedAt": "2026-11-08",
       "checkedTimezone": "America/El_Salvador"
